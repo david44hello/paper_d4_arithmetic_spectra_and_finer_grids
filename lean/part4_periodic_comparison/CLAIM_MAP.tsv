@@ -1,0 +1,18 @@
+paper_claim	paper_section	lean_declaration	scope_class	scope_notes	comparator
+Theorem 1. Comparison, rigidity, mixtures and both linear losses	Section 1 and 5	Periodic.theorem1	PROVED GIVEN	SecondCovolume, UnitRootClassification, CompetitiveCharge, ExactGridComparison, TranslatedTheta. Density one half. The single-rate and mixture comparisons and their rigidity conclusions use J ≤ 0.005. The two loss bounds hold without a step restriction.	yes
+Theorem 2. Exact recovery under the local charge bound	Section 1, 3 and 4	Periodic.theorem2	PROVED GIVEN	SecondCovolume and UnitRootClassification. Assuming the charge bound, the first conclusion applies for d ≤ 10⁻¹⁰. The second gives the alternative J > 0.005 or full grid containment with J = 0.	yes
+Theorem 3. Uniform obstruction and periodic defect	Section 1, 5 and 6	Periodic.theorem3	PROVED GIVEN	SecondCovolume, UnitRootClassification, Separation, GapCompact, TinyBall, TestFamily, PeriodicParseval, PeriodicPoisson, FixedTest, SignedKernels. One positive constant suffices for both claims.	yes
+Proposition. Bounded steps and absolute distances	Section 2	Periodic.Cell.proposition	PROVED	Any covering bound suffices. The proof treats each representative as a distinct occurrence.	yes
+Local finiteness of one period lattice	Section 1	Periodic.finite_near	PROVED	Auxiliary fact for the definition of a sampling window.	yes
+Finiteness of a translated unit-cube population	Section 6	Periodic.Cell.finite_cubeOcc	PROVED	Auxiliary fact for the definition of the cube observables.	yes
+Existence of a least covering radius	Section 1	Periodic.Cell.radius_exists	PROVED	All periodic cells.	no
+A periodic cell satisfying all hypotheses of the proposition	Section 2	Periodic.Rectangular.section_two_nonempty	PROVED	Rectangular box with one side of length two and three of length one.	no
+The fraction of good sites in growing balls	Section 2	Periodic.Cell.good_frequency_limit	PROVED	Given integral squared period norms and integral doubled mixed products, both supplied by the proposition under its hypotheses.	no
+Only testing third endpoints inside the ball	Section 1	Periodic.Cell.J_eq_liminf_stepIn	PROVED	Nonnegative finite covering radius.	no
+Quadratic occupation bound for a finite convolution	Section 5	Periodic.finiteGaussian_convolution	PROVED	For a finite abelian group of order 4M, nonnegative integer occupations total fM with f ≤ 1. The constant eigenvalue is Q and the common lower bound m on the real parts of all eigenvalues is nonnegative.	no
+Uniform obstruction, with only the inputs it uses	Section 6	Periodic.Cloud.uniform_obstruction	PROVED GIVEN	Separation, GapCompact and TinyBall. The centers can vary with the radius.	no
+Attainment of the neighbor distance	Section 6	Periodic.Cell.nthDistance_attained	PROVED	Positive neighbor number.	no
+Integrability of the bad-cube weight	Section 6	Periodic.Cell.integrable_bad	PROVED	Uniform translation over a fundamental cell.	no
+Integrability of the strain contribution	Section 6	Periodic.Cell.integrable_strain	PROVED	The 24 nearest other occurrences are counted with multiplicity.	no
+Energy in a growing ball	Section 1	Periodic.Cell.gaussian_ball_limit	PROVED	One positive Gaussian rate. The limit uses both endpoints inside the ball.	no
+Energy of positive mixtures in a growing ball	Section 1	Periodic.Cell.mixture_ball_limit	PROVED	A nonnegative measure over positive rates. The result allows infinite energy.	no

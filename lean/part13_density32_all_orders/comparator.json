@@ -1,0 +1,17 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "definition_names": [],
+  "theorem_names": [
+    "AllOrdersGap.Paper.order_lemma",
+    "AllOrdersGap.Paper.theorem1",
+    "AllOrdersGap.Paper.one_patch",
+    "AllOrdersGap.Paper.recurrent_patches",
+    "AllOrdersGap.Paper.theorem2"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

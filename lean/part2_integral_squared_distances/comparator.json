@@ -1,0 +1,18 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "theorem_names": [
+    "IntegralSquaredDist.exact_integrality",
+    "IntegralSquaredDist.grid_or_many_unit_pairs",
+    "IntegralSquaredDist.theorem_1_homeomorphism",
+    "IntegralSquaredDist.theorem_1",
+    "IntegralSquaredDist.theorem_2_global_integral",
+    "IntegralSquaredDist.theorem_2"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

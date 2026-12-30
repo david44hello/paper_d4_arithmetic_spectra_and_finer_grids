@@ -1,0 +1,89 @@
+# Kernel axiom audit
+
+Lean reported dependencies for 81 distinct declarations in 31 mapped rows of CLAIM_MAP.tsv. Rows without a declaration: 4.
+
+The permitted kernel axioms are `propext`, `Classical.choice` and `Quot.sound`. CLAIM_MAP.tsv describes the scope of each statement.
+
+| Lean declaration | CLAIM_MAP.tsv lines | Kernel axioms |
+| --- | --- | --- |
+| `AllOrdersGap.Examples.exists_admissible_not_inU` | 8 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Examples.gridRegular_lambda` | 8 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Examples.lambdaConfig_zero_motion` | 8 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Examples.rotatedConfig_zero_motion` | 8 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.LatticeBasic.sum_cos_coprime_eq_ramanujanSum` | 27 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Paper.one_patch` | 4 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Paper.order_lemma` | 2 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Paper.recurrent_patches` | 5 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Paper.theorem1` | 3 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Paper.theorem2` | 6 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec2LineSoundness.exact_line_order` | 14 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec2LineSoundness.lineIndex_bound` | 14 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec2LineSoundness.primAvg_grouped_formula` | 14 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec2LineSoundness.ram_line` | 14 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec2LineSoundness.sec2_grouped_sign_sound` | 15 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec2LineSoundness.totient_le_74_imp_le_six_mul` | 15 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec2LineSoundness.transverse_bound_31_250` | 16 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec2Planar.general_order_rank2_19_180` | 9 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec2Planar.scalarMeanSq_le_one_tenth` | 9 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec2Transverse.adjoined_bounds_at_0124` | 10 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec2Transverse.volume_bound_R_sq_le_84` | 10 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec3Projections.Slice.Step.ord` | 18 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec3Projections.Slice.shortest` | 18 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec3Projections.Slice.step` | 18 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec3Projections.Stage.advance` | 17 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec3Projections.avoid_marked_primes` | 17 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec3Projections.card_largePrimes_le_three` | 23 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec3Projections.exists_fourProjData` | 20 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec3Projections.hermite2` | 19 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec3Projections.hermite3` | 19 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec3Projections.hermite4` | 19 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec3Projections.preliminary_order_bounds` | 23 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec3Projections.roundStep` | 17 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec3Projections.startSafe` | 17 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec3Projections.stepArea` | 18 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec3Projections.stepDet` | 18 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec3VertexLP.bound_k1` | 22 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec3VertexLP.bound_k2` | 22 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec3VertexLP.bound_k2_j1_pos` | 22 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec3VertexLP.bound_k3_all` | 22 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec3VertexLP.bound_k3_j1_ge2` | 22 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec3VertexLP.bound_k3_j1_pos` | 22 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec3VertexLP.bound_k4` | 22 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec3VertexLP.checkAllVerticesFlat_sound` | 21 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec3VertexLP.exists_vertex_le` | 21 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec4Convexity.two_pass_t_lt_75` | 24 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec4OrderLemma.large_order_contradiction` | 25 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec5RootGcd.M0Real_invol` | 26 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec5RootGcd.M0Real_maps_D4_to_2P4` | 26 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec5RootGcd.M0Real_maps_P4_to_D4` | 26 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec5RootGcd.exists_root_nonvanishing_both` | 26 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec5RootGcd.floorCode_add_n` | 28 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec5RootGcd.floorCode_discard_sound` | 28 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec5Theorem1.exists_canonical_sec5_tuple` | 27 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec5Theorem1.sec5_numerator_eq_primAvg` | 27 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec6Chart.chart_distortion_of_local` | 32 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec6Chart.rigid_approx_on_ball` | 32 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec6Chart.uniform_patch_of_local_chart` | 32 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec6OnePatch.one_patch_of_theorem1_and_H` | 30 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec6OnePatch.vague_to_rigid_implies_eventually_window` | 30 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec6Theorem2.recurrent_patches_of_one_patch` | 31 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Sec6Theorem2.theorem2_of_recurrent_patches` | 32 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.SectionUnits.recover_lift` | 12 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.SectionUnits.unit_average` | 12 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.SectionUnits.unit_obstruction` | 12 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.SectionUnits.unit_order` | 12 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Symmetry.H4Lin_isD4Sym` | 11 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Symmetry.exists_canonical_dir_sym` | 11 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Symmetry.section_basis_span_D4_perp` | 11 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Symmetry.signedPermLin_isD4Sym` | 11 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Symmetry.transverseLiftRejected_sound` | 13 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.Symmetry.transverseRootRejected_sound` | 13 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.VagueInfra.schwartz_vague_limit` | 29 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.VagueInfra.unitGap_vague_compact` | 29 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.VagueInfra.unitGap_window3_bound` | 29 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.VagueInfra.vague_compact_counting` | 29 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.checkerboard_rigid` | 7 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.d4RootsInt_card` | 7 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.normalize_triple` | 12 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.quarter_1100_inU` | 7 | `Classical.choice`, `Quot.sound`, `propext` |
+| `AllOrdersGap.third_1000_not_inU` | 7 | `Classical.choice`, `Quot.sound`, `propext` |

@@ -1,0 +1,18 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "definition_names": [],
+  "theorem_names": [
+    "HalfIntegralGap.key_lemma_sec3_prop",
+    "HalfIntegralGap.key_lemma_prime_denom",
+    "HalfIntegralGap.key_lemma_two_shell",
+    "HalfIntegralGap.main_theorem1",
+    "HalfIntegralGap.main_theorem2"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

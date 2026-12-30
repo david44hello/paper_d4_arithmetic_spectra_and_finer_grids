@@ -1,0 +1,20 @@
+Torquato–Stillinger's (2008) 4D Gaussian Crystallization Conjecture Holds at All Rates on Selected Locally Deformed Finer Checkerboard Grids and at High Density for Quarter-Integral Squared Distances
+Version 1. Origin of shared auxiliary Lean developments.
+
+Copyright (C) Dave Goel 2026--now. All rights reserved.
+
+The seven Lean 4 subprojects assembled under lean/ (Parts II, III, IV, XIII,
+XIV, XXII, and XXIII) are original Lean 4 work by Dave Goel and incorporate
+supporting lattice, Fourier-gap, one-ball, periodic-counting, and
+Gaussian-comparison definitions and lemmas from Dave Goel's companion Lean 4
+developments for the four-dimensional checkerboard lattice and high-density
+Fourier-gap framework.
+
+Inside lean/part4_periodic_comparison/, portions of Periodic/Defs.lean,
+Periodic/Counting.lean, RegistryChallenge.lean, and scripts/audit.py adapt
+Dave Goel's prior Apache-2.0 developments (D4Crystallization at revision
+b176a54d4d4f and Riesz-means audit at revision 6bc38511) and retain the
+Apache License, Version 2.0, included in
+lean/part4_periodic_comparison/Apache-2.0.txt.
+
+Lean 4, Mathlib, and their dependencies retain their own licenses.

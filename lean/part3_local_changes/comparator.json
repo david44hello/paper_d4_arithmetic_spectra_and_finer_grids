@@ -1,0 +1,22 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "theorem_names": [
+    "LocalSqDist.sec4_second_covolume_lemma",
+    "LocalSqDist.theorem_gaussian_lower_bound",
+    "LocalSqDist.theorem_equality_density_and_vague_limit",
+    "LocalSqDist.theorem_positive_mixture",
+    "LocalSqDist.theorem_infinite_config",
+    "LocalSqDist.theorem_periodic_equality",
+    "LocalSqDist.corollary_global_near_integral",
+    "LocalSqDist.corollary_block_offsets",
+    "LocalSqDist.corollary_global_near_integral_infinite_and_periodic",
+    "LocalSqDist.corollary_block_offsets_infinite_and_periodic"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "definition_names": [],
+  "theorem_names": [
+    "Periodic.finite_near",
+    "Periodic.Cell.proposition",
+    "Periodic.Cell.finite_cubeOcc",
+    "Periodic.theorem2",
+    "Periodic.theorem1",
+    "Periodic.theorem3"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

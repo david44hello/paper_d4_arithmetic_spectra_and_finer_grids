@@ -1,0 +1,15 @@
+paper	declaration	status	scope	comparator
+Section 2 (Exact integrality)	IntegralSquaredDist.exact_integrality	PROVED	Unconditional. For every locally finite Y ⊆ ℝ⁴ of centered-ball density 1/2 satisfying dist(‖p - q‖², ℤ_{>0}) ≤ 10⁻¹⁰ for all distinct p, q ∈ Y, every squared distance ‖p - q‖² between distinct points of Y is a positive integer.	yes
+Section 3 (Alternative)	IntegralSquaredDist.grid_or_many_unit_pairs	PROVED GIVEN InputG	Under the hypotheses of Section 2 and InputG (G §6.3), either Y lies on a rigid copy of P = D* or the lower limiting ordered unit-pair count per site strictly exceeds 5/4.	yes
+Theorem 1 (Deformed)	IntegralSquaredDist.theorem_1_homeomorphism	PROVED GIVEN InputG, InputAH, InputAJ	There is an absolute ε > 0 such that for every locally finite Y ⊆ ℝ⁴ of density 1/2 satisfying (1), every homeomorphism F of ℝ⁴ with (1 - ε)‖p - q‖ ≤ ‖F p - F q‖ ≤ (1 + ε)‖p - q‖, volume ratio |F⁻¹(B_R)| / |B_R| → 1, and F(Y) of density 1/2, moving each point of F(Y) by at most ε yields X with E_a(X) ≥ E_a(D) for all a > 0, and periodic equality at any a > 0 forces rigid congruence to D₄.	yes
+Theorem 1	IntegralSquaredDist.theorem_1	PROVED GIVEN InputG, InputAH, InputAJ	Direct-shift specialization (F = id) of Theorem 1 (Deformed): moving each point of Y by at most ε gives E_a(X) ≥ E_a(D) for all a > 0, and periodic equality at any a > 0 forces rigid congruence to D₄.	yes
+Section 4 (Global exact gap)	IntegralSquaredDist.theorem_2_global_integral	PROVED GIVEN InputG, InputAC	Every translation-bounded counting configuration with the exact unit Fourier gap satisfying (1) between all distinct occurrences in ℝ⁴ is a rigid copy of D₄.	yes
+Theorem 2	IntegralSquaredDist.theorem_2	PROVED GIVEN InputG, InputAC, InputH	There is an absolute finite R > 0 such that every translation-bounded counting configuration with the exact unit Fourier gap satisfying (1) between distinct occurrences in some closed radius-R ball is a rigid copy of D₄.	yes
+Witnesses	IntegralSquaredDist.D4_satisfiesCond1	PROVED	Concrete witness: D₄ satisfies condition (1).	no
+Witnesses	IntegralSquaredDist.D4Config_isRigidCopyOfD4	PROVED	Concrete witness: D4Config is a rigid copy of D₄.	no
+Witnesses	IntegralSquaredDist.D4Config_isTranslationBounded	PROVED	Concrete witness: D4Config is translation bounded.	no
+Witnesses	IntegralSquaredDist.D4Config_isPeriodic	PROVED	Concrete witness: D4Config is periodic with full-rank lattice D4Lat and shift list [0].	no
+Witnesses	IntegralSquaredDist.D4Config_displacedFromP4	PROVED	Concrete witness: D4Config satisfies DisplacedFromGrid D4Config P4 0.	no
+Witnesses	IntegralSquaredDist.movedFrom_refl	PROVED	Concrete witness: every locally finite set satisfies MovedFrom with identity homeomorphism and zero shift.	no
+Witnesses	IntegralSquaredDist.D4_neighborSqDistErr	PROVED	Concrete witness: every v ∈ D₄ satisfies NeighborSqDistErr v 0 (24 roots at squared distance 2).	no
+Witnesses	IntegralSquaredDist.P4_neighborDistBounds	PROVED	Concrete witness: every v ∈ P₄ satisfies NeighborDistBounds v 1 1 (24 nearest neighbors at distance 1).	no

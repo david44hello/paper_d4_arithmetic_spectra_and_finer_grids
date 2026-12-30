@@ -1,0 +1,10 @@
+The lattice counting proofs and their associated definitions in Periodic/Defs.lean,
+Periodic/Counting.lean and RegistryChallenge.lean adapt parts of D4Crystallization,
+Core/PeriodicWindow.lean and Core/PeriodicDensity.lean at revision b176a54d4d4f.
+The adaptations preserve indices for repeated occurrences and use Lean 4.37.1.
+
+The declaration audit in scripts/audit.py adapts the audit for the Riesz means
+formalization at revision 6bc38511 for this library and its statements.
+
+These portions are copyright (C) Dave Goel 2026--now and retain the Apache
+License, Version 2.0, included in Apache-2.0.txt.

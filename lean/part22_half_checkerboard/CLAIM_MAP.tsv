@@ -1,0 +1,31 @@
+paper	declaration	status	scope	comparator
+Theorem	HalfGrid.gaussian_optimality	PROVED GIVEN ChartB, LocalInput and PeriodicB at a shared tolerance in (0,1), SmallAW, PointwiseInput and PolynomialInput	One tolerance for all positive Gaussian rates. Grid density 8 and site distances d1 and d24 within that tolerance of 1/√2. Arbitrary occupations and individual motions up to the same tolerance. At final centered density 1/2 the lower limiting ordered energy per particle excluding self pairs is at least theta minus one. Equality for periodic configurations forces congruence to the checkerboard.	yes
+Difference lemma	HalfGrid.difference_lemma	PROVED	Section 2. For finite windows, finitely supported nonnegative integer counts, sixteen representatives modulo doubling and a finite step set containing the coordinate basis, the bound is uniform on compact families of continuous nonnegative multipliers whose zero set is exactly the nonzero two-torsion points. The indicator variation is the explicit boundary term. The count is centered by subtracting the window indicator divided by sixteen. The target is one particle per cell.	yes
+Grid	HalfGrid.mem_range_embed	PROVED	The simple root coordinates parametrize the even-sum integer lattice.	no
+Neighbors	HalfGrid.roots_card	PROVED	The norm-squared two shell has 24 members.	no
+Half grid	HalfGrid.half_embed_dist_sq	PROVED	Each squared distance in the supporting lattice is a multiple of one half.	no
+Example	HalfGrid.checkerboard_eligible	PROVED	The checkerboard satisfies all grid and occupation conditions at every nonnegative tolerance.	no
+Reference energy	HalfGrid.checkerboard_energy	PROVED	For each positive rate the ordered energy per particle of this example, excluding self pairs, equals theta minus one.	no
+Small rates	HalfGrid.small_rates	PROVED GIVEN ChartB and SmallAW	Section 1. The chart is rescaled before applying the small-rate comparison.	no
+Labels	HalfGrid.reps_labels	PROVED	Section 2. Unique representatives of the sixteen classes modulo doubling.	no
+Window boundary	HalfGrid.Admissible.boundary	PROVED	Section 2. The normalized indicator variation vanishes under the window exit conditions.	no
+Centering	HalfGrid.Admissible.center	PROVED	Section 3. For admissible windows and counts, a continuous multiplier given everywhere by an absolutely summable real cosine series has normalized centering correction tending to its value at zero divided by sixteen.	no
+Average	HalfGrid.site_average	PROVED	Section 3. For any splitting satisfying the displayed conditions, averaging over all half-periods recovers the checkerboard sum.	no
+Rate variation	HalfGrid.ideal_variation	PROVED	Alternative proof of Section 3 in Lean. For occupations supported in the comparison window and rates bounded below by a fixed positive number, the change in the ideal energy difference is bounded by a constant times the defect times the rate change.	no
+Cover	HalfGrid.uniform_gain	PROVED	Alternative proof of Section 3 in Lean. On a compact positive interval, the Lipschitz loss leaves a uniform gain by a finite subcover.	no
+(1)	HalfGrid.compact_defect_uniform	PROVED GIVEN PointwiseInput	Section 3. For admissible windows and counts, the positive gain and the threshold for each relative error budget are uniform over a compact interval of positive rates.	no
+(2) first bound	HalfGrid.polynomial_upper	PROVED	Section 3. Finite upper bound using the exact number of particles.	no
+(2) second bound	HalfGrid.short_defect	PROVED GIVEN PolynomialInput	Section 3. For admissible windows and counts the defect is controlled by ordered distinct short pairs including collisions, up to negligible error.	no
+Sampling	HalfGrid.sample_admissible	PROVED	Section 4. At grid density eight, final density one half and distortion and motion at most τ ≤ 1/100, retaining cells with center norm strictly below R − 5 satisfies the window hypotheses.	no
+(3)	HalfGrid.pair_bound	PROVED	Section 4. The nonmatching bound uses the coordinate length. In Gaussian.lean, coord_le_norm bounds it by twenty times the Euclidean norm.	no
+Within a cell	HalfGrid.same_cell_bound	PROVED	Section 4. Distinct pairs sharing a cell are charged to twice the defect.	no
+Smoothing	HalfGrid.box_smoothing	PROVED	Section 4. Positive box length and finitely supported labels of norm at most one with controlled variation on the generators.	no
+Frames	HalfGrid.frames	PROVED	Section 4. Orthogonal frames for a sufficiently small positive distortion with quadratic error and drift bounds.	no
+(4) reference	HalfGrid.Placement.References.lower	PROVED GIVEN LocalInput	Section 4. At any fixed positive rate and admissible scales the smoothed list has the claimed limiting lower bound.	no
+(4) lattice	HalfGrid.tendsto_listEnergy_embed_of_pos	PROVED	Section 4. Normalized lattice list energy tends to theta for eventually nonempty windows with vanishing relative exits at each positive rate.	no
+(5)	HalfGrid.compact_comparison	PROVED	Section 4. Uniform bound on compact positive rate intervals for the difference of energy changes of linked lists at admissible scales, with a separate summable boundary term.	no
+Boundary cancellation	HalfGrid.Placement.negligible_weighted	PROVED	Section 4. For τ ≤ 1/100, fixed positive box length and nonnegative summable weights the weighted boundary term divided by the number of cells tends to zero.	no
+Large rates	HalfGrid.steep_comparison	PROVED	Section 4. For linked lists at admissible scales and rates a ≥ 1 the short-pair gain decays with exponent 1.56 and the defect cost with exponent 1.6, including the exact diagonal imbalance.	no
+Regularity	HalfGrid.irregular_count_bound	PROVED	Section 4. For 0 < τ ≤ 1/100 and 22τ ≤ ε < 1 the irregular fraction is controlled by the normalized defect and a vanishing error.	no
+Periodic classes	HalfGrid.periodic_regular	PROVED	Section 4. For periodic configurations a vanishing irregular fraction along expanding balls forces regularity at every occurrence.	no
+Conclusion	HalfGrid.Placement.to_conclusion	PROVED GIVEN PeriodicB	Section 4. At admissible scales the positive normalized defect gain gives comparison and periodic equality rigidity.	no
